@@ -1,14 +1,15 @@
-let num = 153;    //এটা বুঝতে হবে 
-let original = num;
+// armstrong_number 
+// 153 = 1 * 1 * 1 + 5 * 5 * 5 + 3 * 3 * 3
 
-let digit1 = Math.floor(num / 100);
-let digit2 = Math.floor((num % 100) / 10);
-let digit3 = num % 10;
+let num = 153;
+let d1 = Math.floor(num / 100);  // 1 pabo
+let d2 = Math.floor((num % 100) / 10) // 5 pabo
+let d3 = num % 10; // 3 pabo 
+let sum = d1 ** 3 + d2 ** 3 + d3 ** 3;
 
-let sum = digit1**3 + digit2**3 + digit3**3;
-
-if (sum === original) {
+if (sum === num){
     console.log("Armstrong");
-} else {
+}
+else{
     console.log("Not Armstrong");
 }
